@@ -26,7 +26,7 @@ The AI checks which attacks are valid for each target, then scores them using da
 | --- | --- |
 | [Scene Selector](https://github.com/VladTempest/com.mnuinteractive.sceneselector/blob/b2eae34ad0c37c091888a1e684ff03020f2e1c3c/SceneSelector/Editor/SceneSelectorToolbar.cs#L43-L89) | Switches scenes from an editor window and prompts to save pending changes before opening another scene. |
 | [Root Debug Visuals](https://github.com/VladTempest/com.mnuinteractive.rootdebugvisuals/blob/e24739c05ead4c5c1a5f98d1b896c0c488ed94d5/Editor/RootDebugVisualizer.cs#L92-L135) | Draws wireframe boxes and spheres in the Scene view to make empty root objects visible, with or without a collider. |
-| [Spell’em Up! · Spawner Inspector](https://github.com/VladTempest/Spell-Em-Up-Released/blob/afb36993adf70bf72c48c54f8957540dd5feb801/Assets/Editor/EnemySpawnerEditor.cs#L8-L27) | Shows only the settings relevant to the selected spawn shape, cycle and trigger. For example, switching from a timer to a button replaces the delay field with a key selector. |
+| [Spell’em Up! · Spawner Inspector](https://github.com/VladTempest/Spell-Em-Up-Released/blob/dark_fantasy_master/Assets/Editor/EnemySpawnerEditor.cs#L8-L27) | Shows only the settings relevant to the selected spawn shape, cycle and trigger. For example, switching from a timer to a button replaces the delay field with a key selector. |
 
 ## Mobile games
 
