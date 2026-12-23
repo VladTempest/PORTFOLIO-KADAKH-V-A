@@ -30,8 +30,20 @@ The AI checks which attacks are valid for each target, then scores them using da
 
 ## Mobile games
 
-- **EVEGOPLAYON · Lead Unity Developer** — I led gameplay and UI development on mobile projects including *Witch’s Potion Shop*. I used playtests to decide which mechanics to keep for soft launch and shipped builds to mobile stores.
-- **Panoramik Games · Unity Developer** — I built shared Unity packages, automated builds and extended uGUI and animation systems across projects. My work at the studio included [Mighty Party](https://apps.apple.com/us/app/mighty-party-battle-heroes/id1163805393) and [Auto Brawl Chess](https://apps.apple.com/us/app/auto-brawl-chess-battle-royale/id1495162677).
+**EVEGOPLAYON · Lead Unity Developer**
+
+I led gameplay and UI development on mobile projects including *Witch’s Potion Shop*. I used playtests to decide which mechanics to keep for soft launch and shipped builds to mobile stores.
+
+**[Panoramik Games](https://panoramikgames.com/) · Unity Developer**
+
+I built shared Unity packages, automated builds and extended uGUI and animation systems across projects.
+
+| Game | Links |
+| --- | --- |
+| Mighty Party | [Google Play](https://play.google.com/store/apps/details?id=com.panoramik.mightyparty) · [App Store](https://apps.apple.com/us/app/mighty-party-battle-heroes/id1163805393) |
+| Auto Brawl Chess | [Google Play](https://play.google.com/store/apps/details?id=com.panoramik.autochess) · [App Store](https://apps.apple.com/us/app/auto-brawl-chess-battle-royale/id1495162677) |
+| LYSSA | [Google Play](https://play.google.com/store/apps/details?id=com.panoramik.lyssa) · [App Store](https://apps.apple.com/us/app/lyssa-goddess-of-rage/id6469112395) |
+| Radiance | [Launch announcement on LinkedIn](https://www.linkedin.com/posts/panoramik-games_radiance-techlaunch-gamedevcommunity-activity-7133769943329722368-QCPK) |
 
 ---
 
